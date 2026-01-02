@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - My Portfolio</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="articles.html">Articles</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+      <h1>Hubungi Saya</h1>
+      <p>Untuk informasi lebih lanjut, silakan hubungi saya melalui email atau formulir di bawah ini.</p>
+      <form action="/submit-contact" method="post">
+        <label for="name">Nama:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="message">Pesan:</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br><br>
+        
+        <button type="submit">Kirim</button>
+      </form>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        <p><a href="index.html">Back to Home</a> | <a href="projects.html">View Projects</a> | <a href="articles.html">Read Articles</a></p>
+    </footer>
+</body>
+</html>
